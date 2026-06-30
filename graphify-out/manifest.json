@@ -1,0 +1,257 @@
+{
+  "/Users/apple/WebstormProjects/eventflow-app/.graphify_detect.json": {
+    "mtime": 1782835097.163389,
+    "ast_hash": "3688fec6ddf0b644794f6bd37ecaa243",
+    "semantic_hash": "3688fec6ddf0b644794f6bd37ecaa243"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/.vscode/extensions.json": {
+    "mtime": 1782831718.5504012,
+    "ast_hash": "5dba3691b63ffe22f6fa2d1091c7f072",
+    "semantic_hash": "5dba3691b63ffe22f6fa2d1091c7f072"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/.vscode/launch.json": {
+    "mtime": 1782831828.1674004,
+    "ast_hash": "435f6d9fda0b934ad80d68c11047988a",
+    "semantic_hash": "435f6d9fda0b934ad80d68c11047988a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/eslint.config.mjs": {
+    "mtime": 1782832484.2822628,
+    "ast_hash": "b390e6c76960d7db6a2e771a37e94b57",
+    "semantic_hash": "b390e6c76960d7db6a2e771a37e94b57"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/package.json": {
+    "mtime": 1782831828.1683912,
+    "ast_hash": "f0f1fe73411ff70a5b4fb3384e7d8e67",
+    "semantic_hash": "f0f1fe73411ff70a5b4fb3384e7d8e67"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/src/api-gateway/api-gateway.spec.ts": {
+    "mtime": 1782831828.1686559,
+    "ast_hash": "fc29470dd7f80cbffd62520cfb794c1d",
+    "semantic_hash": "fc29470dd7f80cbffd62520cfb794c1d"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/src/support/global-setup.ts": {
+    "mtime": 1782831828.1687605,
+    "ast_hash": "730db1cd2caaf97a1e01258f96b31a9e",
+    "semantic_hash": "730db1cd2caaf97a1e01258f96b31a9e"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/src/support/global-teardown.ts": {
+    "mtime": 1782831828.1688473,
+    "ast_hash": "fbf22fed6a6d10d081ca83f724466e6a",
+    "semantic_hash": "fbf22fed6a6d10d081ca83f724466e6a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/src/support/test-setup.ts": {
+    "mtime": 1782831828.1690612,
+    "ast_hash": "12ec43179847b061c48f0cdb4309e611",
+    "semantic_hash": "12ec43179847b061c48f0cdb4309e611"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway-e2e/tsconfig.json": {
+    "mtime": 1782832484.2676299,
+    "ast_hash": "03d0d39fd2bcebf9f40000f8ed40f098",
+    "semantic_hash": "03d0d39fd2bcebf9f40000f8ed40f098"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/eslint.config.mjs": {
+    "mtime": 1782832583.798599,
+    "ast_hash": "b390e6c76960d7db6a2e771a37e94b57",
+    "semantic_hash": "b390e6c76960d7db6a2e771a37e94b57"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/package.json": {
+    "mtime": 1782832897.8793979,
+    "ast_hash": "a99c6f5939ee7775fb8921c4b9e32e13",
+    "semantic_hash": "a99c6f5939ee7775fb8921c4b9e32e13"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/app/app.controller.spec.ts": {
+    "mtime": 1782831828.1702437,
+    "ast_hash": "ab7c934e7bb3acff1d2b422d03fe5be4",
+    "semantic_hash": "ab7c934e7bb3acff1d2b422d03fe5be4"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/app/app.controller.ts": {
+    "mtime": 1782831828.1699812,
+    "ast_hash": "a958c267bcbe91a0a8dc9aad92cdff5a",
+    "semantic_hash": "a958c267bcbe91a0a8dc9aad92cdff5a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/app/app.module.ts": {
+    "mtime": 1782831828.1700728,
+    "ast_hash": "c04a15e4b533d6ed3f26d17d17d061e9",
+    "semantic_hash": "c04a15e4b533d6ed3f26d17d17d061e9"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/app/app.service.spec.ts": {
+    "mtime": 1782831828.17032,
+    "ast_hash": "180c9ec96605c17b8de05a81606f1059",
+    "semantic_hash": "180c9ec96605c17b8de05a81606f1059"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/app/app.service.ts": {
+    "mtime": 1782831828.170167,
+    "ast_hash": "498a3e45e5e2487f0b19b9553557fcea",
+    "semantic_hash": "498a3e45e5e2487f0b19b9553557fcea"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/src/main.ts": {
+    "mtime": 1782831828.1668284,
+    "ast_hash": "5cbd3f78c1ba5f619b3653cbce23dd0c",
+    "semantic_hash": "5cbd3f78c1ba5f619b3653cbce23dd0c"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/tsconfig.app.json": {
+    "mtime": 1782832653.7065217,
+    "ast_hash": "ad8ee803f148d025eb840be3aee6622d",
+    "semantic_hash": "ad8ee803f148d025eb840be3aee6622d"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/tsconfig.json": {
+    "mtime": 1782832670.2127569,
+    "ast_hash": "0fe01712338ee6ec9b7b1a4b46f67dc4",
+    "semantic_hash": "0fe01712338ee6ec9b7b1a4b46f67dc4"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/tsconfig.spec.json": {
+    "mtime": 1782832666.9783564,
+    "ast_hash": "a42553a6c099030f558b37d9a2ebcd02",
+    "semantic_hash": "a42553a6c099030f558b37d9a2ebcd02"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/api-gateway/webpack.config.js": {
+    "mtime": 1782831828.1673102,
+    "ast_hash": "3cacbe93f49274479c3461c61b5411e9",
+    "semantic_hash": "3cacbe93f49274479c3461c61b5411e9"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/eslint.config.mjs": {
+    "mtime": 1782832484.279184,
+    "ast_hash": "b390e6c76960d7db6a2e771a37e94b57",
+    "semantic_hash": "b390e6c76960d7db6a2e771a37e94b57"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/package.json": {
+    "mtime": 1782831787.4069958,
+    "ast_hash": "b148d7f7a348498e709c080a69762ccf",
+    "semantic_hash": "b148d7f7a348498e709c080a69762ccf"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/src/auth-service/auth-service.spec.ts": {
+    "mtime": 1782831787.4072878,
+    "ast_hash": "fc29470dd7f80cbffd62520cfb794c1d",
+    "semantic_hash": "fc29470dd7f80cbffd62520cfb794c1d"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/src/support/global-setup.ts": {
+    "mtime": 1782831787.407397,
+    "ast_hash": "730db1cd2caaf97a1e01258f96b31a9e",
+    "semantic_hash": "730db1cd2caaf97a1e01258f96b31a9e"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/src/support/global-teardown.ts": {
+    "mtime": 1782831787.4074733,
+    "ast_hash": "fbf22fed6a6d10d081ca83f724466e6a",
+    "semantic_hash": "fbf22fed6a6d10d081ca83f724466e6a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/src/support/test-setup.ts": {
+    "mtime": 1782831787.4075453,
+    "ast_hash": "12ec43179847b061c48f0cdb4309e611",
+    "semantic_hash": "12ec43179847b061c48f0cdb4309e611"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service-e2e/tsconfig.json": {
+    "mtime": 1782832484.2764049,
+    "ast_hash": "611fd4d900559a3aa1d6e60b3ab47935",
+    "semantic_hash": "611fd4d900559a3aa1d6e60b3ab47935"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/eslint.config.mjs": {
+    "mtime": 1782832595.0696676,
+    "ast_hash": "b390e6c76960d7db6a2e771a37e94b57",
+    "semantic_hash": "b390e6c76960d7db6a2e771a37e94b57"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/package.json": {
+    "mtime": 1782832897.2841845,
+    "ast_hash": "bd6ad4891bd5d5c6164608be5159e93b",
+    "semantic_hash": "bd6ad4891bd5d5c6164608be5159e93b"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/app/app.controller.spec.ts": {
+    "mtime": 1782831787.4082205,
+    "ast_hash": "ab7c934e7bb3acff1d2b422d03fe5be4",
+    "semantic_hash": "ab7c934e7bb3acff1d2b422d03fe5be4"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/app/app.controller.ts": {
+    "mtime": 1782831787.408016,
+    "ast_hash": "a958c267bcbe91a0a8dc9aad92cdff5a",
+    "semantic_hash": "a958c267bcbe91a0a8dc9aad92cdff5a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/app/app.module.ts": {
+    "mtime": 1782831787.4080882,
+    "ast_hash": "c04a15e4b533d6ed3f26d17d17d061e9",
+    "semantic_hash": "c04a15e4b533d6ed3f26d17d17d061e9"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/app/app.service.spec.ts": {
+    "mtime": 1782831787.4082887,
+    "ast_hash": "180c9ec96605c17b8de05a81606f1059",
+    "semantic_hash": "180c9ec96605c17b8de05a81606f1059"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/app/app.service.ts": {
+    "mtime": 1782831787.4081535,
+    "ast_hash": "498a3e45e5e2487f0b19b9553557fcea",
+    "semantic_hash": "498a3e45e5e2487f0b19b9553557fcea"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/src/main.ts": {
+    "mtime": 1782832601.9065356,
+    "ast_hash": "5716b016f9946df6402e6972019318df",
+    "semantic_hash": "5716b016f9946df6402e6972019318df"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/tsconfig.app.json": {
+    "mtime": 1782832653.2453358,
+    "ast_hash": "ad8ee803f148d025eb840be3aee6622d",
+    "semantic_hash": "ad8ee803f148d025eb840be3aee6622d"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/tsconfig.json": {
+    "mtime": 1782832669.7957973,
+    "ast_hash": "0fe01712338ee6ec9b7b1a4b46f67dc4",
+    "semantic_hash": "0fe01712338ee6ec9b7b1a4b46f67dc4"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/tsconfig.spec.json": {
+    "mtime": 1782832666.5105634,
+    "ast_hash": "a42553a6c099030f558b37d9a2ebcd02",
+    "semantic_hash": "a42553a6c099030f558b37d9a2ebcd02"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/apps/auth-service/webpack.config.js": {
+    "mtime": 1782831787.4061117,
+    "ast_hash": "3cacbe93f49274479c3461c61b5411e9",
+    "semantic_hash": "3cacbe93f49274479c3461c61b5411e9"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/eslint.config.mjs": {
+    "mtime": 1782831718.5512555,
+    "ast_hash": "ee8cc4e99459fa27ecc9b443da733ea7",
+    "semantic_hash": "ee8cc4e99459fa27ecc9b443da733ea7"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/graph.json": {
+    "mtime": 1782832811.1860769,
+    "ast_hash": "efde9f5298e7bb2088cd542b1cacc1be",
+    "semantic_hash": "efde9f5298e7bb2088cd542b1cacc1be"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/jest.config.ts": {
+    "mtime": 1782831718.5514467,
+    "ast_hash": "1772a8c5e107f5203f5087ca9ecc63f8",
+    "semantic_hash": "1772a8c5e107f5203f5087ca9ecc63f8"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/jest.preset.js": {
+    "mtime": 1782831718.5513809,
+    "ast_hash": "b1a5855bbb0a456c7d76dc4f62f88ac6",
+    "semantic_hash": "b1a5855bbb0a456c7d76dc4f62f88ac6"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/nx.json": {
+    "mtime": 1782834965.633103,
+    "ast_hash": "8802b6063c73627bd08e5f5e8ee98daf",
+    "semantic_hash": "8802b6063c73627bd08e5f5e8ee98daf"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/package.json": {
+    "mtime": 1782834981.4089706,
+    "ast_hash": "de544098b61d731d538f5bec4738638a",
+    "semantic_hash": "de544098b61d731d538f5bec4738638a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/project.json": {
+    "mtime": 1782834977.825154,
+    "ast_hash": "a8f798250eb4c7a616f974936398540a",
+    "semantic_hash": "a8f798250eb4c7a616f974936398540a"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/tsconfig.base.json": {
+    "mtime": 1782831718.5501227,
+    "ast_hash": "672740d28a0325d02e9e3f0f21f025d9",
+    "semantic_hash": "672740d28a0325d02e9e3f0f21f025d9"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/tsconfig.json": {
+    "mtime": 1782832844.623064,
+    "ast_hash": "f0c234dfc586737a803c0a3fb725aaf7",
+    "semantic_hash": "f0c234dfc586737a803c0a3fb725aaf7"
+  },
+  "/Users/apple/WebstormProjects/eventflow-app/README.md": {
+    "mtime": 1782831705.7226996,
+    "ast_hash": "485b4c84acbb573271298e5d59380b3a",
+    "semantic_hash": "485b4c84acbb573271298e5d59380b3a"
+  }
+}

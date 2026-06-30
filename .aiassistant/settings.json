@@ -1,0 +1,14 @@
+{
+  "skills": {
+    "graphify": {
+      "name": "graphify",
+      "description": "Knowledge graph from code/documents: /graphify, query, path, explain.",
+      "location": ".aiassistant/skills/graphify/SKILL.md"
+    },
+    "tdd": {
+      "name": "tdd",
+      "description": "Strict TDD: RED → GREEN → REFACTOR, one test at a time.",
+      "location": ".aiassistant/skills/tdd/SKILL.md"
+    }
+  }
+}

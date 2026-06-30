@@ -1,0 +1,1303 @@
+{
+  "nodes": [
+    {
+      "id": "api_gateway_service",
+      "label": "@eventflow-app/api-gateway Service",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/package.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e",
+      "label": "@eventflow-app/api-gateway-e2e",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/package.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_main",
+      "label": "main.ts bootstrap entry",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/main.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_app_module",
+      "label": "AppModule NestJS Module",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/app/app.module.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_app_controller",
+      "label": "AppController GET /",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/app/app.controller.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_app_service",
+      "label": "AppService getData",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/app/app.service.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_app_controller_spec",
+      "label": "AppController Unit Test",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/app/app.controller.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_app_service_spec",
+      "label": "AppService Unit Test",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/src/app/app.service.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_spec",
+      "label": "API Gateway E2E Spec",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/src/api-gateway/api-gateway.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_global_setup",
+      "label": "E2E Global Setup waitForPortOpen",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/src/support/global-setup.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_global_teardown",
+      "label": "E2E Global Teardown killPort",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/src/support/global-teardown.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_test_setup",
+      "label": "E2E Test Setup Axios Config",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/src/support/test-setup.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "vscode_extensions_config",
+      "label": "Recommended VS Code Extensions",
+      "file_type": "code",
+      "source_file": ".vscode/extensions.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "vscode_debug_config_api_gateway",
+      "label": "Debug @eventflow-app/api-gateway",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "vscode_debug_config_eventflow_app",
+      "label": "Debug @eventflow-app/eventflow-app",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "vscode_debug_config_auth_service",
+      "label": "Debug @eventflow-app/auth-service",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_tsconfig",
+      "label": "api-gateway-e2e tsconfig",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/tsconfig.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_tsconfig",
+      "label": "api-gateway root tsconfig",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/tsconfig.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_tsconfig_app",
+      "label": "api-gateway tsconfig.app.json",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/tsconfig.app.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_tsconfig_spec",
+      "label": "api-gateway tsconfig.spec.json",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/tsconfig.spec.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tsconfig_base",
+      "label": "tsconfig.base.json (root)",
+      "file_type": "code",
+      "source_file": "tsconfig.base.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_eslint_config",
+      "label": "api-gateway ESLint config",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/eslint.config.mjs",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e_eslint_config",
+      "label": "api-gateway-e2e ESLint config",
+      "file_type": "code",
+      "source_file": "apps/api-gateway-e2e/eslint.config.mjs",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "root_eslint_config",
+      "label": "Root ESLint config",
+      "file_type": "code",
+      "source_file": "eslint.config.mjs",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service",
+      "label": "Auth Service",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/main.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway",
+      "label": "API Gateway",
+      "file_type": "code",
+      "source_file": "apps/api-gateway/webpack.config.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_app_module",
+      "label": "Auth Service AppModule",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/app/app.module.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_app_controller",
+      "label": "Auth Service AppController",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/app/app.controller.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_app_service",
+      "label": "Auth Service AppService",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/app/app.service.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_e2e_spec",
+      "label": "Auth Service E2E Spec",
+      "file_type": "code",
+      "source_file": "apps/auth-service-e2e/src/auth-service/auth-service.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_e2e_global_setup",
+      "label": "E2E Global Setup",
+      "file_type": "code",
+      "source_file": "apps/auth-service-e2e/src/support/global-setup.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_e2e_global_teardown",
+      "label": "E2E Global Teardown",
+      "file_type": "code",
+      "source_file": "apps/auth-service-e2e/src/support/global-teardown.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_e2e_test_setup",
+      "label": "E2E Test Setup",
+      "file_type": "code",
+      "source_file": "apps/auth-service-e2e/src/support/test-setup.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_app_controller_spec",
+      "label": "AppController Unit Tests",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/app/app.controller.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_app_service_spec",
+      "label": "AppService Unit Tests",
+      "file_type": "code",
+      "source_file": "apps/auth-service/src/app/app.service.spec.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "eslint_config_mjs",
+      "label": "ESLint Configuration",
+      "file_type": "code",
+      "source_file": "eslint.config.mjs",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graph_json",
+      "label": "NX Project Graph",
+      "file_type": "code",
+      "source_file": "graph.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "jest_config_ts",
+      "label": "Jest Configuration",
+      "file_type": "code",
+      "source_file": "jest.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "jest_preset_js",
+      "label": "Jest Preset",
+      "file_type": "code",
+      "source_file": "jest.preset.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "nx_json",
+      "label": "NX Workspace Configuration",
+      "file_type": "code",
+      "source_file": "nx.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "package_json",
+      "label": "Package Manifest",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "project_json",
+      "label": "Workspace Project Configuration",
+      "file_type": "code",
+      "source_file": "project.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_md",
+      "label": "README Documentation",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tsconfig_base_json",
+      "label": "Base TypeScript Configuration",
+      "file_type": "code",
+      "source_file": "tsconfig.base.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tsconfig_json",
+      "label": "Root TypeScript Configuration",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service",
+      "label": "Auth Service Application",
+      "file_type": "code",
+      "source_file": "graph.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway",
+      "label": "API Gateway Application",
+      "file_type": "code",
+      "source_file": "graph.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_service_e2e",
+      "label": "Auth Service E2E Tests",
+      "file_type": "code",
+      "source_file": "graph.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_gateway_e2e",
+      "label": "API Gateway E2E Tests",
+      "file_type": "code",
+      "source_file": "graph.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "eventflow_app",
+      "label": "EventflowApp Project",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "nx",
+      "label": "NX Monorepo Tool",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "nestjs",
+      "label": "NestJS Framework",
+      "file_type": "rationale",
+      "source_file": "package.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "api_gateway_main",
+      "target": "api_gateway_app_module",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/main.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_controller",
+      "target": "api_gateway_app_service",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.controller.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_module",
+      "target": "api_gateway_app_controller",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.module.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_module",
+      "target": "api_gateway_app_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.module.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_controller_spec",
+      "target": "api_gateway_app_controller",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.controller.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_controller_spec",
+      "target": "api_gateway_app_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.controller.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_app_service_spec",
+      "target": "api_gateway_app_service",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/app/app.service.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_spec",
+      "target": "api_gateway_service",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/src/api-gateway/api-gateway.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_global_setup",
+      "target": "api_gateway_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/src/support/global-setup.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_global_teardown",
+      "target": "api_gateway_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/src/support/global-teardown.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_test_setup",
+      "target": "api_gateway_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/src/support/test-setup.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "vscode_debug_config_api_gateway",
+      "target": "api_gateway_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "vscode_debug_config_eventflow_app",
+      "target": "api_gateway_tsconfig_app",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "vscode_debug_config_auth_service",
+      "target": "api_gateway_tsconfig_app",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": ".vscode/launch.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig",
+      "target": "tsconfig_base",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig_app",
+      "target": "tsconfig_base",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.app.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig_spec",
+      "target": "tsconfig_base",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.spec.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_tsconfig",
+      "target": "tsconfig_base",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig",
+      "target": "api_gateway_tsconfig_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig",
+      "target": "api_gateway_tsconfig_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_tsconfig_spec",
+      "target": "api_gateway_tsconfig_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.spec.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_eslint_config",
+      "target": "root_eslint_config",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/eslint.config.mjs",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e_eslint_config",
+      "target": "root_eslint_config",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/eslint.config.mjs",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway_e2e",
+      "target": "api_gateway_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_e2e_spec",
+      "target": "auth_service",
+      "relation": "tests",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service-e2e/package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_e2e_global_setup",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "apps/auth-service-e2e/src/support/global-setup.ts",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "auth_service_e2e_global_teardown",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "apps/auth-service-e2e/src/support/global-teardown.ts",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "auth_service_e2e_test_setup",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "apps/auth-service-e2e/src/support/test-setup.ts",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "auth_service_e2e_global_setup",
+      "target": "auth_service_e2e_global_teardown",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service-e2e/src/support/global-setup.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_app_controller",
+      "target": "auth_service_app_service",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service/src/app/app.controller.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_app_controller_spec",
+      "target": "auth_service_app_controller",
+      "relation": "tests",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service/src/app/app.controller.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service_app_service_spec",
+      "target": "auth_service_app_service",
+      "relation": "tests",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service/src/app/app.service.spec.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_gateway",
+      "target": "auth_service",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.5,
+      "source_file": "apps/api-gateway/webpack.config.js",
+      "source_location": null,
+      "weight": 0.5
+    },
+    {
+      "source": "tsconfig_json",
+      "target": "tsconfig_base_json",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tsconfig_json",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tsconfig_json",
+      "target": "api_gateway",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tsconfig_json",
+      "target": "auth_service_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tsconfig_json",
+      "target": "api_gateway_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tsconfig.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "api_gateway",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "auth_service_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "api_gateway_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "nestjs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "package_json",
+      "target": "nx",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "nx_json",
+      "target": "eslint_config_mjs",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "nx.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "nx_json",
+      "target": "jest_config_ts",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "nx.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "nx_json",
+      "target": "jest_preset_js",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "nx.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "project_json",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "project.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "project_json",
+      "target": "api_gateway",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "project.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "eventflow_app",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "graph_json",
+      "target": "auth_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "graph.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "graph_json",
+      "target": "api_gateway",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "graph.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "graph_json",
+      "target": "auth_service_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "graph.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "graph_json",
+      "target": "api_gateway_e2e",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "graph.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "eventflow_app",
+      "target": "auth_service",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "eventflow_app",
+      "target": "api_gateway",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "eventflow_app",
+      "target": "nx",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "eventflow_app",
+      "target": "nestjs",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "package.json",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_service",
+      "target": "api_gateway",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "graph.json",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "api_gateway_service_assembly",
+      "label": "API Gateway Application Assembly",
+      "nodes": [
+        "api_gateway_service",
+        "api_gateway_main",
+        "api_gateway_app_module",
+        "api_gateway_app_controller",
+        "api_gateway_app_service"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/src/main.ts"
+    },
+    {
+      "id": "api_gateway_unit_test_suite",
+      "label": "API Gateway Unit Test Suite",
+      "nodes": [
+        "api_gateway_app_controller_spec",
+        "api_gateway_app_service_spec",
+        "api_gateway_app_controller",
+        "api_gateway_app_service"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway/tsconfig.spec.json"
+    },
+    {
+      "id": "api_gateway_e2e_test_suite",
+      "label": "API Gateway E2E Test Suite",
+      "nodes": [
+        "api_gateway_e2e",
+        "api_gateway_e2e_spec",
+        "api_gateway_e2e_global_setup",
+        "api_gateway_e2e_global_teardown",
+        "api_gateway_e2e_test_setup",
+        "api_gateway_service"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api-gateway-e2e/package.json"
+    },
+    {
+      "id": "auth_service_architecture",
+      "label": "Auth Service Architecture",
+      "nodes": [
+        "auth_service_app_module",
+        "auth_service_app_controller",
+        "auth_service_app_service"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service/src/app/app.module.ts"
+    },
+    {
+      "id": "auth_service_test_suite",
+      "label": "Auth Service Test Suite",
+      "nodes": [
+        "auth_service_app_controller_spec",
+        "auth_service_app_service_spec",
+        "auth_service_e2e_spec"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "apps/auth-service-e2e/src/auth-service/auth-service.spec.ts"
+    },
+    {
+      "id": "auth_service_e2e_lifecycle",
+      "label": "E2E Test Lifecycle",
+      "nodes": [
+        "auth_service_e2e_global_setup",
+        "auth_service_e2e_test_setup",
+        "auth_service_e2e_spec",
+        "auth_service_e2e_global_teardown"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/auth-service-e2e/src/support/global-setup.ts"
+    },
+    {
+      "id": "root_config_suite",
+      "label": "Root Configuration Suite",
+      "nodes": [
+        "eslint_config_mjs",
+        "jest_config_ts",
+        "jest_preset_js",
+        "nx_json",
+        "package_json",
+        "project_json",
+        "tsconfig_base_json",
+        "tsconfig_json"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "nx.json"
+    },
+    {
+      "id": "project_applications",
+      "label": "EventflowApp Applications",
+      "nodes": [
+        "eventflow_app",
+        "auth_service",
+        "api_gateway",
+        "auth_service_e2e",
+        "api_gateway_e2e"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "graph.json"
+    },
+    {
+      "id": "nestjs_tech_stack",
+      "label": "NestJS and NX Technology Stack",
+      "nodes": [
+        "nestjs",
+        "nx",
+        "eventflow_app"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "package.json"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

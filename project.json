@@ -1,0 +1,11 @@
+{
+  "name": "workspace",
+  "targets": {
+    "dev": {
+      "command": "nx run-many -t serve -p @eventflow-app/auth-service @eventflow-app/api-gateway"
+    },
+    "prod": {
+      "command": "nx run-many -t build -p @eventflow-app/auth-service @eventflow-app/api-gateway"
+    }
+  }
+}
