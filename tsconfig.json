@@ -4,16 +4,16 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/auth-service-e2e"
+      "path": "./auth-service"
     },
     {
-      "path": "./apps/api-gateway-e2e"
+      "path": "./api-gateway"
     },
     {
-      "path": "./apps/auth-service"
+      "path": "./auth-service-e2e"
     },
     {
-      "path": "./apps/api-gateway"
+      "path": "./api-gateway-e2e"
     }
   ]
 }

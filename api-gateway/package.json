@@ -11,7 +11,7 @@
           "env": {
             "NODE_ENV": "production"
           },
-          "cwd": "apps/api-gateway"
+          "cwd": "api-gateway"
         },
         "configurations": {
           "development": {

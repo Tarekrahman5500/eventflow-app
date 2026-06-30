@@ -1,8 +1,7 @@
 ---
-name: nestjs-nx
-description: NestJS + NX monorepo conventions
-paths: ["apps/**/*.ts", "apps/**/package.json"]
+apply: always
 ---
+
 - NX workspace with `apps/` directory. Two apps: `auth-service` and `api-gateway`.
 - Both use NestJS 11 with `@nestjs/common`, `@nestjs/core`, `@nestjs/platform-express`.
 - Import from `@nestjs/common` (not `@nestjs/common` subpaths).

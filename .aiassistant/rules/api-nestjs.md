@@ -5,8 +5,8 @@ apply: always
 - Controller: `@Controller('prefix')`, inject service via constructor (`private readonly service: AppService`).
 - Module: `@Module({ controllers: [...], providers: [...] })`.
 - Use `@Get()`, `@Post()`, `@Put()`, `@Delete()` decorators, never raw `req/res`.
-- Use `@Body(new ValidationPipe())` for input validation (or custom Zod pipe if used).
-- DTOs as plain classes or Zod schemas. If using Zod, define in `*.schema.ts` files.
+- Don't use `@Body(new ValidationPipe())` — we use `nestjs-zod` with the `ZodValidationPipe` registered globally via `APP_PIPE` in `AppModule`. Validation is automatic on `@Body()`, `@Query()`, `@Params()` when the parameter type is a Zod DTO.
+- DTOs: define a Zod schema, then export a class `extending createZodDto(schema)`. Use the class as the type on `@Body()` / `@Query()` / `@Params()`. Place in `*.schema.ts` files.
 - Service layer: stateless, injectable, single responsibility. Methods <= 15 lines.
 - Exception filters: extend `ExceptionFilter` for custom error responses.
 - Global prefix is set to `api` in `main.ts`.

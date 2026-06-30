@@ -53,9 +53,8 @@
         "targetName": "test"
       },
       "exclude": [
-        "apps/eventflow-app-e2e/**/*",
-        "auth-service-e2e/**/*",
-        "api-gateway-e2e/**/*"
+        "api-gateway-e2e/**/*",
+        "auth-service-e2e/**/*"
       ]
     }
   ],
