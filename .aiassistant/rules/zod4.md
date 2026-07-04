@@ -1,5 +1,6 @@
 ---
-apply: always
+apply: by model decision
+instructions: when ask for create dto model
 ---
 
 - Zod 4 is current stable (`zod@^4.0.0`, latest 4.4.3). Install with `bun add zod`.

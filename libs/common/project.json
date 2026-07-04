@@ -1,0 +1,16 @@
+{
+  "name": "@eventflow-app/common",
+  "sourceRoot": "libs/common/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "tsConfig": "libs/common/tsconfig.lib.json",
+        "main": "libs/common/src/index.ts",
+        "outputPath": "dist/libs/common"
+      }
+    }
+  }
+}

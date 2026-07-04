@@ -1,5 +1,5 @@
 const { NxAppWebpackPlugin } = require('@nx/webpack/app-plugin');
-const { join } = require('path');
+const { join, resolve } = require('path');
 
 module.exports = {
   output: {
@@ -8,6 +8,12 @@ module.exports = {
     ...(process.env.NODE_ENV !== 'production' && {
       devtoolModuleFilenameTemplate: '[absolute-resource-path]',
     }),
+  },
+  resolve: {
+    alias: {
+      '@app/common': resolve(__dirname, '..', 'libs/common/src'),
+      '@app/kafka': resolve(__dirname, '..', 'libs/kafka/src'),
+    },
   },
   plugins: [
     new NxAppWebpackPlugin({

@@ -1,5 +1,5 @@
 ---
-apply: always
+apply: by model decision
 ---
 
 - Target: `es2022`, module: `nodenext`, moduleResolution: `nodenext`.

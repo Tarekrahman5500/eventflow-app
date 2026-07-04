@@ -1,0 +1,18 @@
+### Health check
+GET http://localhost:3001/api
+
+### Simulate user registration
+POST http://localhost:3001/api/register
+Content-Type: application/json
+
+{
+  "email": "trkwok006@gmal.com"
+}
+
+### Simulate user registration (another)
+POST http://localhost:3001/api/register
+Content-Type: application/json
+
+{
+  "email": "user-2@test.com"
+}

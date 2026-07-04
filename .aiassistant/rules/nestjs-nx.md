@@ -1,5 +1,5 @@
 ---
-apply: always
+apply: by model decision
 ---
 
 - NX workspace with `apps/` directory. Two apps: `auth-service` and `api-gateway`.

@@ -1,5 +1,5 @@
 ---
-apply: always
+apply: by model decision
 ---
 
 - Controller: `@Controller('prefix')`, inject service via constructor (`private readonly service: AppService`).
