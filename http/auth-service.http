@@ -6,7 +6,7 @@ POST http://localhost:3001/api/register
 Content-Type: application/json
 
 {
-  "email": "trkwok006@gmal.com"
+  "email": "trkwok006@gkmal.com"
 }
 
 ### Simulate user registration (another)

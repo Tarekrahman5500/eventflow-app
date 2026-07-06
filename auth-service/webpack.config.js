@@ -13,6 +13,7 @@ module.exports = {
     alias: {
       '@app/common': resolve(__dirname, '..', 'libs/common/src'),
       '@app/kafka': resolve(__dirname, '..', 'libs/kafka/src'),
+      '@app/database': resolve(__dirname, '..', 'libs/database/src'),
     },
   },
   plugins: [

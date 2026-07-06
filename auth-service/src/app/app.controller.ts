@@ -1,6 +1,7 @@
 import { Body, Controller, Get, Post } from '@nestjs/common';
 
 import { AppService } from './app.service';
+import { RegisterDto } from './schemas';
 
 @Controller()
 export class AppController {
@@ -12,7 +13,7 @@ export class AppController {
   }
 
   @Post('register')
-  simulateUserRegistration(@Body('email') email: string) {
-    return this.appService.simulateUserRegistration(email);
+  simulateUserRegistration(@Body() dto: RegisterDto) {
+    return this.appService.simulateUserRegistration(dto.email);
   }
 }

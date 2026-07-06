@@ -52,10 +52,7 @@
       "options": {
         "targetName": "test"
       },
-      "exclude": [
-        "api-gateway-e2e/**/*",
-        "auth-service-e2e/**/*"
-      ]
+      "exclude": ["api-gateway-e2e/**/*", "auth-service-e2e/**/*"]
     }
   ],
   "targetDefaults": {

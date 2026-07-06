@@ -9,9 +9,12 @@ import { Logger } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { SERVICES, SERVICES_PORT } from '@app/common';
 
+import { parseEnv } from './app/env';
 import { AppModule } from './app/app.module';
 
 async function bootstrap() {
+  parseEnv();
+
   const app = await NestFactory.create(AppModule);
   const globalPrefix = 'api';
   app.setGlobalPrefix(globalPrefix);

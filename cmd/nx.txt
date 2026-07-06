@@ -1,0 +1,11 @@
+# Application
+bunx nx g @nx/nest:application --name=api --directory=apps/api
+
+# Library
+bunx nx g @nx/nest:library --name=database --directory=libs/database
+
+# Feature library
+bunx nx g @nx/nest:library --name=auth --directory=libs/auth
+
+# Shared library
+bunx nx g @nx/nest:library --name=common --directory=libs/common
