@@ -9,3 +9,9 @@ export type UserType = {
 export type UserPayload = Pick<UserType, 'id' | 'email'> & {
   roles: string[];
 };
+
+export type JwtPayload = {
+  userId: string;
+  email: string;
+  role: string;
+};

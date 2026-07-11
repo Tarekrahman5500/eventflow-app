@@ -4,5 +4,6 @@ export * from './constants';
 export * from './enum';
 export * from './filters';
 export * from './schemas/email.schema';
+export * from './schemas/auth.schema';
 export * from './types';
 export * from './utils';

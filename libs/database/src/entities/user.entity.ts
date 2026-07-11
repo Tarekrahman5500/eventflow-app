@@ -16,6 +16,7 @@ export const UserRoleEnum = pgEnum(
 
 export const Users = pgTable(TABLE_NAMES.USERS, {
   id: uuidColumn(USER_COLUMNS.ID).primaryKey(),
+  name: varchar(USER_COLUMNS.NAME, { length: 255 }).notNull(),
   email: varchar(USER_COLUMNS.EMAIL, { length: 255 }).notNull().unique(),
   password: varchar(USER_COLUMNS.PASSWORD, {
     length: 255,

@@ -8,6 +8,7 @@ export const ENUM_NAMES = {
 
 export const USER_COLUMNS = {
   ID: 'id',
+  NAME: 'name',
   EMAIL: 'email',
   PASSWORD: 'password',
   ROLE: 'role',

@@ -2,7 +2,7 @@
   "name": "@eventflow-app/database",
   "version": "0.0.1",
   "private": true,
-  "main": "index.ts",
+  "main": "src/index.ts",
   "types": "./src/index.ts",
   "exports": {
     ".": {

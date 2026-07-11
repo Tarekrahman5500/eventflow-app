@@ -1,23 +1,44 @@
 import { Module } from '@nestjs/common';
-import { JwtModule } from '@nestjs/jwt';
+import { JwtService } from '@nestjs/jwt';
+
+import {
+  ACCESS_TOKEN_JWT,
+  REFRESH_TOKEN_JWT,
+  JwtTokenService,
+} from '../jwt-token.service';
 
 import { getEnv } from './env.config';
 
 @Module({
-  imports: [
-    JwtModule.registerAsync({
+  providers: [
+    JwtTokenService,
+    {
+      provide: ACCESS_TOKEN_JWT,
       useFactory: () => {
         const env = getEnv();
-        return {
-          secret: env.JWT_SECRET,
+        return new JwtService({
+          secret: env.ACCESS_TOKEN_SECRET,
           signOptions: {
             expiresIn:
-              env.JWT_EXPIRES_IN as `${number}${'s' | 'm' | 'h' | 'd'}`,
+              env.ACCESS_TOKEN_EXPIRES_IN as `${number}${'s' | 'm' | 'h' | 'd'}`,
           },
-        };
+        });
       },
-    }),
+    },
+    {
+      provide: REFRESH_TOKEN_JWT,
+      useFactory: () => {
+        const env = getEnv();
+        return new JwtService({
+          secret: env.REFRESH_TOKEN_SECRET,
+          signOptions: {
+            expiresIn:
+              env.REFRESH_TOKEN_EXPIRES_IN as `${number}${'s' | 'm' | 'h' | 'd'}`,
+          },
+        });
+      },
+    },
   ],
-  exports: [JwtModule],
+  exports: [JwtTokenService],
 })
 export class JwtConfigModule {}

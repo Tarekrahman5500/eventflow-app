@@ -1,5 +1,5 @@
-export { DatabaseModule } from '../database.module';
-export { DatabaseService } from '../database.service';
+export * from './database.module';
 export * from './constants';
-export * from './entities';
 export * from './utils';
+export * from './entities';
+export * from './database.service';

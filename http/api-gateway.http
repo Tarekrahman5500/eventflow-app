@@ -1,0 +1,28 @@
+### Health check (public)
+GET http://localhost:3000/api
+
+### Register (public)
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "John",
+  "email": "john@test.com",
+  "password": "password123"
+}
+
+### Login (public)
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "john@test.com",
+  "password": "password123"
+}
+
+### Get profile (auth required)
+GET http://localhost:3000/api/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjMjIyN2Q5NS1kY2RmLTRiYWMtYjVjZi0yOTQ3ZjU3ZGI2ZDIiLCJlbWFpbCI6ImpvaG5AdGVzdC5jb20iLCJyb2xlIjoiVVNFUiIsImlhdCI6MTc4Mzc3MjQ5NiwiZXhwIjoxNzgzNzczMzk2fQ.cDTfoz_Zqkn2M24XeY-uZi-3E2I6_KMj0Vqx9lYcl9o
+
+### Get profile without token (should 401)
+GET http://localhost:3000/api/auth/profile

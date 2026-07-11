@@ -2,5 +2,9 @@
   "name": "@eventflow-app/common",
   "version": "0.0.1",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "nestjs-zod": "^5.4.0",
+    "zod": "^4.4.3"
+  }
 }

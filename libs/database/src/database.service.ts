@@ -1,7 +1,8 @@
 import { Injectable, OnModuleDestroy } from '@nestjs/common';
 import { Pool } from 'pg';
 import { drizzle, NodePgDatabase } from 'drizzle-orm/node-postgres';
-import * as schema from './src/entities';
+
+import * as schema from './entities';
 
 @Injectable()
 export class DatabaseService implements OnModuleDestroy {
